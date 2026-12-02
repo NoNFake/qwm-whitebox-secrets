@@ -1,0 +1,26 @@
+{
+  "name": "hitebox-secrets",
+  "version": "1.0.0",
+  "description": "OpenCode/FuckCode plugin: whitebox secrets and SAST scan into evidence.db",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.ts",
+    "./server": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "bun test"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": ">=2",
+    "effect": "^4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@opencode/plugin": {
+      "optional": true
+    },
+    "effect": {
+      "optional": true
+    }
+  }
+}
