@@ -254,8 +254,10 @@ export async function scan(input: { dir: string; mode?: Mode; config?: string })
       }
       semgrepHits = parsed.hits
       warnings = warnings.concat(parsed.warnings)
-      if (result.code !== 0 && semgrepHits.length === 0)
-        throw new Error(`semgrep failed (exit ${result.code}): ${tail(result.stderr)}`)
+      if (result.code !== 0) {
+        if (semgrepHits.length === 0) throw new Error(`semgrep failed (exit ${result.code}): ${tail(result.stderr)}`)
+        warnings.push(`semgrep exited ${result.code}, results may be partial: ${tail(result.stderr)}`)
+      }
     }
 
     const scanned = { gitleaks: gitleaksHits.length, semgrep: semgrepHits.length }
