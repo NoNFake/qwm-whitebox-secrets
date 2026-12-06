@@ -1,5 +1,5 @@
 {
-  "name": "hitebox-secrets",
+  "name": "@nonfake/qwm-whitebox-secrets",
   "version": "1.0.0",
   "description": "OpenCode/FuckCode plugin: whitebox secrets and SAST scan into evidence.db",
   "type": "module",
@@ -8,6 +8,11 @@
     ".": "./src/index.ts",
     "./server": "./src/index.ts"
   },
+  "files": [
+    "src",
+    "LICENSE",
+    "readme"
+  ],
   "scripts": {
     "test": "bun test"
   },

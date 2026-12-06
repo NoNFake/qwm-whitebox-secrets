@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# Install hitebox-secrets for opencode and/or fuckcode.
+# Install qwm-whitebox-secrets for opencode and/or fuckcode.
 # Local:  ./install.sh
-# Remote: curl -fsSL https://raw.githubusercontent.com/NoNFake/hitebox-secrets-plugin/main/install.sh | bash
+# Remote: curl -fsSL https://raw.githubusercontent.com/NoNFake/qwm-whitebox-secrets/main/install.sh | bash
 set -euo pipefail
 
 files=(package.json src/index.ts src/scan.ts src/evidence.ts)
-raw="${HITEBOX_SECRETS_RAW:-https://raw.githubusercontent.com/NoNFake/hitebox-secrets-plugin/main}"
+raw="${QWM_WHITEBOX_SECRETS_RAW:-https://raw.githubusercontent.com/NoNFake/qwm-whitebox-secrets/main}"
 raw="${raw%/}"
 
 self="${BASH_SOURCE[0]:-}"
@@ -28,7 +28,7 @@ found=0
 for tool in opencode fuckcode; do
   command -v "$tool" >/dev/null 2>&1 || { echo "skip: $tool not in PATH"; continue; }
   found=1
-  dest="$config/$tool/plugins/hitebox-secrets"
+  dest="$config/$tool/plugins/qwm-whitebox-secrets"
 
   if [ -e "$dest" ]; then
     backup="$dest.bak.$(date +%Y%m%d%H%M%S)"

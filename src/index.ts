@@ -85,8 +85,8 @@ function render(result: {
 }
 
 export default define({
-  id: "hitebox-secrets",
-  effect: Effect.fn("HiteboxSecrets")(function* (ctx) {
+  id: "qwm-whitebox-secrets",
+  effect: Effect.fn("QwmWhiteboxSecrets")(function* (ctx) {
     const root = ctx.location.directory
 
     yield* ctx.tool.transform((editor) =>

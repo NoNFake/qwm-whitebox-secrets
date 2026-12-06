@@ -1,4 +1,4 @@
-hitebox-secrets
+qwm-whitebox-secrets
 ------------------------
 
 A whitebox scan tool for OpenCode and FuckCode.
@@ -33,20 +33,20 @@ Install
 ------------------------
 
 Linux and macOS:
-curl -fsSL https://raw.githubusercontent.com/NoNFake/hitebox-secrets-plugin/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/NoNFake/qwm-whitebox-secrets/main/install.sh | bash
 
 
 Install from a clone:
-git clone https://github.com/NoNFake/hitebox-secrets-plugin.git
-cd hitebox-secrets-plugin
+git clone https://github.com/NoNFake/qwm-whitebox-secrets.git
+cd qwm-whitebox-secrets
 ./install.sh
 
 
 The installer detects `opencode` and `fuckcode` on PATH and installs the
 plugin for each one it finds:
 
-~/.config/opencode/plugins/hitebox-secrets/
-~/.config/fuckcode/plugins/hitebox-secrets/
+~/.config/opencode/plugins/qwm-whitebox-secrets/
+~/.config/fuckcode/plugins/qwm-whitebox-secrets/
 
 An existing copy is moved to `<dir>.bak.<date>` before it is replaced,
 so re-run the same command to update. Restart opencode / fuckcode after
@@ -113,5 +113,5 @@ tool output.
 Uninstall
 ------------------------
 
-rm -rf ~/.config/opencode/plugins/hitebox-secrets
-rm -rf ~/.config/fuckcode/plugins/hitebox-secrets
+rm -rf ~/.config/opencode/plugins/qwm-whitebox-secrets
+rm -rf ~/.config/fuckcode/plugins/qwm-whitebox-secrets

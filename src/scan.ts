@@ -211,7 +211,7 @@ export async function scan(input: { dir: string; mode?: Mode; config?: string })
         .join("; ")}. Then retry whitebox_scan.`,
     )
 
-  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "hitebox-secrets-"))
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "qwm-whitebox-secrets-"))
   try {
     let gitleaksHits: Hit[] = []
     let semgrepHits: Hit[] = []
