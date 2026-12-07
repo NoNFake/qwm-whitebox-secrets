@@ -32,6 +32,22 @@ A missing scanner is reported by the tool with the install command.
 Install
 ------------------------
 
+Install from npm:
+
+fuckcode plugin add @nonfake/qwm-whitebox-secrets
+
+Or add the package to `~/.config/fuckcode/fuckcode.jsonc`
+(or a project `fuckcode.jsonc` / `opencode.jsonc`):
+
+"plugins": ["@nonfake/qwm-whitebox-secrets"]
+
+No global `npm install` is needed: FuckCode/OpenCode loads the
+package and provides `effect` and `@opencode/plugin`.
+
+
+Install with the installer
+------------------------
+
 Linux and macOS:
 curl -fsSL https://raw.githubusercontent.com/NoNFake/qwm-whitebox-secrets/main/install.sh | bash
 
@@ -51,8 +67,6 @@ plugin for each one it finds:
 An existing copy is moved to `<dir>.bak.<date>` before it is replaced,
 so re-run the same command to update. Restart opencode / fuckcode after
 installing.
-
-No npm install is needed: the host provides `effect` and `@opencode/plugin`.
 
 
 Usage
