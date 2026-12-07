@@ -4,6 +4,10 @@
   "description": "OpenCode/FuckCode plugin: whitebox secrets and SAST scan into evidence.db",
   "type": "module",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NoNFake/qwm-whitebox-secrets.git"
+  },
   "exports": {
     ".": "./src/index.ts",
     "./server": "./src/index.ts"
